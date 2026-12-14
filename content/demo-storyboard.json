@@ -1,0 +1,423 @@
+{
+  "project": {
+    "slug": "demo",
+    "title": "What is an AI Agent?",
+    "topic": "What is an AI Agent — an English explainer for students and builders",
+    "description": "A voice-over driven motion graphics explainer. Chatbots answer. Agents act. The film breaks down the model + tools + loop anatomy with a live flight-booking example.",
+    "language": "en",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "voice": "en-US-ChristopherNeural"
+  },
+  "scenes": [
+    {
+      "slug": "hook",
+      "type": "title",
+      "section": "INTRODUCTION",
+      "preset": "maskReveal",
+      "background": "grid",
+      "narration": "You've probably used AI a lot. But have you ever used an AI agent?",
+      "content": {
+        "eyebrow": "AGENT ENGLISH — EXPLAINER 01",
+        "title": "You've used AI a lot.",
+        "accent": "an agent?",
+        "subline": "The difference between getting an answer and getting a job done.",
+        "badge": "TEXT ONLY",
+        "chat": {
+          "user": "Plan my trip to Tokyo",
+          "assistant": [
+            "Sure — here's a plan:",
+            "1. Compare flights",
+            "2. Find hotels",
+            "3. Build an itinerary"
+          ],
+          "footer": "Now you do the rest."
+        },
+        "accentPrefix": "But have you used"
+      },
+      "voCues": [
+        "You've probably used AI a lot.",
+        "But have you ever used an AI agent?"
+      ]
+    },
+    {
+      "slug": "definition",
+      "type": "definition",
+      "section": "DEFINITION",
+      "preset": "scaleReveal",
+      "background": "grid",
+      "narration": "An AI agent is not just a chat window. It's a model... plus tools... plus a loop.",
+      "content": {
+        "eyebrow": "02 — DEFINITION",
+        "title": "An AI Agent =",
+        "subline": "Not a chat window. A system that gets work done.",
+        "stamp": "A MODEL THAT ACTS.",
+        "formula": [
+          {
+            "label": "MODEL",
+            "tamil": "understands",
+            "detail": "language · reasoning"
+          },
+          {
+            "label": "TOOLS",
+            "tamil": "acts in the world",
+            "detail": "browser · code · files"
+          },
+          {
+            "label": "LOOP",
+            "tamil": "keeps trying",
+            "detail": "observe · act · repeat"
+          }
+        ]
+      },
+      "voCues": [
+        "An AI agent is not just a chat window.",
+        "It's a model...",
+        "plus tools...",
+        "plus a loop."
+      ]
+    },
+    {
+      "slug": "loop",
+      "type": "loop",
+      "section": "THE LOOP",
+      "preset": "nodeActivation",
+      "background": "orbit",
+      "narration": "It observes the screen. It thinks. It acts. Then it repeats.",
+      "content": {
+        "eyebrow": "03 — THE LOOP",
+        "title": "Observe. Think.",
+        "accent": "Act. Repeat.",
+        "subline": "Every step happens on screen.",
+        "nodes": [
+          {
+            "label": "OBSERVE",
+            "tamil": "looks",
+            "detail": "screen · data · result"
+          },
+          {
+            "label": "THINK",
+            "tamil": "thinks",
+            "detail": "plan · decide · check"
+          },
+          {
+            "label": "ACT",
+            "tamil": "acts",
+            "detail": "click · type · call"
+          }
+        ],
+        "screen": [
+          "Reading the page…",
+          "Planning next step…",
+          "Clicking “Compare”…",
+          "Checking the result…"
+        ]
+      },
+      "voCues": [
+        "It observes the screen.",
+        "It thinks.",
+        "It acts.",
+        "Then it repeats."
+      ]
+    },
+    {
+      "slug": "compare",
+      "type": "compare",
+      "section": "COMPARISON",
+      "preset": "splitScreen",
+      "background": "split",
+      "narration": "A chatbot gives you an answer. An agent does the work for you.",
+      "content": {
+        "eyebrow": "04 — CHATBOT vs AGENT",
+        "title": "Not just answers. Action.",
+        "left": {
+          "label": "CHATBOT",
+          "tamil": "tells you.",
+          "query": "Book a cheap flight",
+          "reply": [
+            "Here are 6 steps…",
+            "Compare prices.",
+            "Choose a date.",
+            "Fill the form."
+          ],
+          "footer": "You do the work"
+        },
+        "right": {
+          "label": "AGENT",
+          "tamil": "does it.",
+          "goal": "Book a cheap flight",
+          "steps": [
+            "Search",
+            "Compare",
+            "Book"
+          ],
+          "footer": "It does the work"
+        },
+        "verdict": "ANSWER  →  ACTION"
+      },
+      "voCues": [
+        "A chatbot gives you an answer.",
+        "An agent does the work for you."
+      ]
+    },
+    {
+      "slug": "workflow",
+      "type": "workflow",
+      "section": "WORKFLOW",
+      "preset": "drawLine",
+      "background": "grid",
+      "narration": "Give it a goal, and it plans, opens the browser, searches, and compares.",
+      "content": {
+        "eyebrow": "05 — WORKFLOW",
+        "title": "Give it a goal, it makes a plan.",
+        "subline": "It breaks a task into steps.",
+        "goal": "Book the cheapest flight · Chennai → Singapore",
+        "steps": [
+          {
+            "label": "UNDERSTAND",
+            "tamil": "breaks down the goal"
+          },
+          {
+            "label": "PLAN",
+            "tamil": "lays out steps"
+          },
+          {
+            "label": "BROWSE",
+            "tamil": "opens the browser"
+          },
+          {
+            "label": "COMPARE",
+            "tamil": "looks at options"
+          },
+          {
+            "label": "DECIDE",
+            "tamil": "picks the right one"
+          }
+        ],
+        "browser": {
+          "query": "cheapest flight Chennai to Singapore",
+          "rows": [
+            {
+              "airline": "IndiGo",
+              "price": "₹18,420",
+              "time": "08:40 — 11:55"
+            },
+            {
+              "airline": "AirAsia",
+              "price": "₹19,850",
+              "time": "13:10 — 16:25"
+            },
+            {
+              "airline": "Singapore Airlines",
+              "price": "₹24,900",
+              "time": "21:05 — 00:20"
+            }
+          ]
+        }
+      },
+      "voCues": [
+        "Give it a goal,",
+        "it makes a plan,",
+        "opens the browser,",
+        "searches,",
+        "and compares."
+      ]
+    },
+    {
+      "slug": "practice",
+      "type": "demo",
+      "section": "IN PRACTICE",
+      "preset": "cameraPush",
+      "background": "spotlight",
+      "narration": "For example, ask it to book the cheapest flight. It checks flights, compares prices, asks your approval, and books.",
+      "content": {
+        "eyebrow": "06 — IN PRACTICE",
+        "title": "Book the cheapest flight.",
+        "subline": "From search to booking — in one run.",
+        "goal": "Book the cheapest flight · Chennai → Singapore",
+        "browser": {
+          "query": "cheapest flight Chennai → Singapore",
+          "rows": [
+            {
+              "airline": "IndiGo",
+              "price": "₹18,420",
+              "time": "08:40 — 11:55",
+              "tag": "BEST PRICE"
+            },
+            {
+              "airline": "AirAsia",
+              "price": "₹19,850",
+              "time": "13:10 — 16:25"
+            },
+            {
+              "airline": "Singapore Airlines",
+              "price": "₹24,900",
+              "time": "21:05 — 00:20"
+            }
+          ]
+        },
+        "approval": {
+          "title": "Book this flight?",
+          "detail": "IndiGo · MAA → SIN · Fri, 14 Mar",
+          "price": "₹18,420",
+          "note": "The agent asks before it books."
+        },
+        "result": {
+          "label": "BOOKED",
+          "code": "AT-4821",
+          "detail": "Chennai → Singapore · Fri, 14 Mar"
+        }
+      },
+      "voCues": [
+        "For example, ask it to book the cheapest flight...",
+        "It checks the flights,",
+        "compares prices,",
+        "asks for your approval,",
+        "and books."
+      ]
+    },
+    {
+      "slug": "tools",
+      "type": "tools",
+      "section": "TOOLS",
+      "preset": "stagger",
+      "background": "grid",
+      "narration": "It gets a browser, code, files, and an inbox — tools for everything.",
+      "content": {
+        "eyebrow": "07 — TOOLS",
+        "title": "No tools, no agent.",
+        "subline": "The model is the brain. Tools are the hands.",
+        "note": "HANDS, NOT JUST A BRAIN.",
+        "tools": [
+          {
+            "key": "browser",
+            "label": "BROWSER",
+            "tamil": "read anything",
+            "detail": "search · navigate · extract"
+          },
+          {
+            "key": "code",
+            "label": "CODE",
+            "tamil": "run anything",
+            "detail": "run · test · automate"
+          },
+          {
+            "key": "files",
+            "label": "FILES",
+            "tamil": "change anything",
+            "detail": "read · write · organize"
+          },
+          {
+            "key": "inbox",
+            "label": "INBOX",
+            "tamil": "send anything",
+            "detail": "draft · send · reply"
+          }
+        ]
+      },
+      "voCues": [
+        "It gets a browser,",
+        "code,",
+        "files,",
+        "an inbox —",
+        "tools for everything."
+      ]
+    },
+    {
+      "slug": "guardrails",
+      "type": "mechanics",
+      "section": "GUARDRAILS",
+      "preset": "blurReveal",
+      "background": "spotlight",
+      "narration": "But this is not magic. It stops when it should. It asks first. Those are guardrails.",
+      "content": {
+        "eyebrow": "08 — GUARDRAILS",
+        "title": "Not magic.",
+        "accent": "Just a loop.",
+        "subline": "It stops when it should. It asks first.",
+        "approval": {
+          "title": "Send this email?",
+          "detail": "To: 12 clients · Subject: March update",
+          "action": "Needs approval",
+          "note": "No permission, no action."
+        },
+        "notes": [
+          "Every step is visible",
+          "You approve risky actions",
+          "It stops when it should"
+        ]
+      },
+      "voCues": [
+        "But this is not magic.",
+        "It stops when it should.",
+        "It asks first.",
+        "Those are guardrails."
+      ]
+    },
+    {
+      "slug": "summary",
+      "type": "summary",
+      "section": "ANATOMY",
+      "preset": "stagger",
+      "background": "grid",
+      "narration": "Memory... tools... guardrails. Together, those make an AI agent.",
+      "content": {
+        "eyebrow": "09 — ANATOMY",
+        "title": "The three parts of an AI agent.",
+        "formula": "MODEL + MEMORY + TOOLS + GUARDRAILS",
+        "pillars": [
+          {
+            "label": "MEMORY",
+            "tamil": "memory",
+            "detail": "what happened before"
+          },
+          {
+            "label": "TOOLS",
+            "tamil": "tools",
+            "detail": "what it can do in the world"
+          },
+          {
+            "label": "GUARDRAILS",
+            "tamil": "guardrails",
+            "detail": "where it must stop"
+          }
+        ]
+      },
+      "voCues": [
+        "Memory...",
+        "tools...",
+        "guardrails.",
+        "Together, those make an AI agent."
+      ]
+    },
+    {
+      "slug": "outro",
+      "type": "outro",
+      "section": "OUTRO",
+      "preset": "maskReveal",
+      "background": "minimal",
+      "narration": "Less chat. More done. It's a loop.",
+      "content": {
+        "eyebrow": "10 — OUTRO",
+        "title": "Less chat.",
+        "accent": "More done.",
+        "brand": "AGENT ENGLISH",
+        "tagline": "AI, explained simply.",
+        "next": "NEXT — BUILD YOUR FIRST AI AGENT",
+        "chips": [
+          "OBSERVE",
+          "THINK",
+          "ACT",
+          "REPEAT"
+        ]
+      },
+      "voCues": [
+        "Less chat.",
+        "More done.",
+        "It's a loop."
+      ]
+    }
+  ]
+}

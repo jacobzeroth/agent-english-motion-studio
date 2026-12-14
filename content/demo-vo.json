@@ -1,0 +1,1172 @@
+{
+  "voice": "en-US-ChristopherNeural",
+  "lead": 0.85,
+  "sceneGap": 0.52,
+  "cueGap": 0.14,
+  "tail": 1.6,
+  "duration": 56.8028,
+  "audio": "projects/demo/audio/voiceover.wav",
+  "scenes": [
+    {
+      "slug": "hook",
+      "start": 0.0,
+      "end": 5.2181,
+      "duration": 5.2181,
+      "voStart": 0.85,
+      "voOffset": 0.85,
+      "audioDuration": 4.1081,
+      "cues": [
+        {
+          "text": "You've probably used AI a lot.",
+          "start": 0.85,
+          "end": 2.7635,
+          "lines": [
+            "You've probably used AI a lot."
+          ],
+          "words": [
+            {
+              "text": "You've",
+              "start": 0.85,
+              "end": 1.1489
+            },
+            {
+              "text": "probably",
+              "start": 1.1689,
+              "end": 1.4678
+            },
+            {
+              "text": "used",
+              "start": 1.4878,
+              "end": 1.7867
+            },
+            {
+              "text": "AI",
+              "start": 1.8067,
+              "end": 2.1056
+            },
+            {
+              "text": "a",
+              "start": 2.1256,
+              "end": 2.4245
+            },
+            {
+              "text": "lot",
+              "start": 2.4445,
+              "end": 2.7435
+            }
+          ]
+        },
+        {
+          "text": "But have you ever used an AI agent?",
+          "start": 2.9035,
+          "end": 4.9581,
+          "lines": [
+            "But have you ever used an AI agent?"
+          ],
+          "words": [
+            {
+              "text": "But",
+              "start": 2.9035,
+              "end": 3.1403
+            },
+            {
+              "text": "have",
+              "start": 3.1603,
+              "end": 3.3971
+            },
+            {
+              "text": "you",
+              "start": 3.4171,
+              "end": 3.6539
+            },
+            {
+              "text": "ever",
+              "start": 3.6739,
+              "end": 3.9108
+            },
+            {
+              "text": "used",
+              "start": 3.9308,
+              "end": 4.1676
+            },
+            {
+              "text": "an",
+              "start": 4.1876,
+              "end": 4.4244
+            },
+            {
+              "text": "AI",
+              "start": 4.4444,
+              "end": 4.6813
+            },
+            {
+              "text": "agent",
+              "start": 4.7013,
+              "end": 4.9381
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "definition",
+      "start": 5.2181,
+      "end": 11.396,
+      "duration": 6.1779,
+      "voStart": 5.4781,
+      "voOffset": 0.26,
+      "audioDuration": 5.6579,
+      "cues": [
+        {
+          "text": "An AI agent is not just a chat window.",
+          "start": 0.26,
+          "end": 2.9481,
+          "lines": [
+            "An AI agent is not just a chat window."
+          ],
+          "words": [
+            {
+              "text": "An",
+              "start": 0.26,
+              "end": 0.5387
+            },
+            {
+              "text": "AI",
+              "start": 0.5587,
+              "end": 0.8374
+            },
+            {
+              "text": "agent",
+              "start": 0.8574,
+              "end": 1.136
+            },
+            {
+              "text": "is",
+              "start": 1.156,
+              "end": 1.4347
+            },
+            {
+              "text": "not",
+              "start": 1.4547,
+              "end": 1.7334
+            },
+            {
+              "text": "just",
+              "start": 1.7534,
+              "end": 2.0321
+            },
+            {
+              "text": "a",
+              "start": 2.0521,
+              "end": 2.3307
+            },
+            {
+              "text": "chat",
+              "start": 2.3507,
+              "end": 2.6294
+            },
+            {
+              "text": "window",
+              "start": 2.6494,
+              "end": 2.9281
+            }
+          ]
+        },
+        {
+          "text": "It's a model...",
+          "start": 3.0881,
+          "end": 3.8343,
+          "lines": [
+            "It's a model..."
+          ],
+          "words": [
+            {
+              "text": "It's",
+              "start": 3.0881,
+              "end": 3.3168
+            },
+            {
+              "text": "a",
+              "start": 3.3368,
+              "end": 3.5655
+            },
+            {
+              "text": "model",
+              "start": 3.5855,
+              "end": 3.8143
+            }
+          ]
+        },
+        {
+          "text": "plus tools...",
+          "start": 3.9742,
+          "end": 4.9881,
+          "lines": [
+            "plus tools..."
+          ],
+          "words": [
+            {
+              "text": "plus",
+              "start": 3.9742,
+              "end": 4.4612
+            },
+            {
+              "text": "tools",
+              "start": 4.4812,
+              "end": 4.9681
+            }
+          ]
+        },
+        {
+          "text": "plus a loop.",
+          "start": 5.1281,
+          "end": 5.9179,
+          "lines": [
+            "plus a loop."
+          ],
+          "words": [
+            {
+              "text": "plus",
+              "start": 5.1281,
+              "end": 5.3714
+            },
+            {
+              "text": "a",
+              "start": 5.3914,
+              "end": 5.6346
+            },
+            {
+              "text": "loop",
+              "start": 5.6546,
+              "end": 5.8979
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "loop",
+      "start": 11.396,
+      "end": 16.2726,
+      "duration": 4.8766,
+      "voStart": 11.656,
+      "voOffset": 0.26,
+      "audioDuration": 4.3566,
+      "cues": [
+        {
+          "text": "It observes the screen.",
+          "start": 0.26,
+          "end": 1.6033,
+          "lines": [
+            "It observes the screen."
+          ],
+          "words": [
+            {
+              "text": "It",
+              "start": 0.26,
+              "end": 0.5758
+            },
+            {
+              "text": "observes",
+              "start": 0.5958,
+              "end": 0.9116
+            },
+            {
+              "text": "the",
+              "start": 0.9316,
+              "end": 1.2474
+            },
+            {
+              "text": "screen",
+              "start": 1.2674,
+              "end": 1.5833
+            }
+          ]
+        },
+        {
+          "text": "It thinks.",
+          "start": 1.7432,
+          "end": 2.4897,
+          "lines": [
+            "It thinks."
+          ],
+          "words": [
+            {
+              "text": "It",
+              "start": 1.7432,
+              "end": 2.0965
+            },
+            {
+              "text": "thinks",
+              "start": 2.1165,
+              "end": 2.4697
+            }
+          ]
+        },
+        {
+          "text": "It acts.",
+          "start": 2.6297,
+          "end": 3.4155,
+          "lines": [
+            "It acts."
+          ],
+          "words": [
+            {
+              "text": "It",
+              "start": 2.6297,
+              "end": 3.0026
+            },
+            {
+              "text": "acts",
+              "start": 3.0226,
+              "end": 3.3955
+            }
+          ]
+        },
+        {
+          "text": "Then it repeats.",
+          "start": 3.5555,
+          "end": 4.6166,
+          "lines": [
+            "Then it repeats."
+          ],
+          "words": [
+            {
+              "text": "Then",
+              "start": 3.5555,
+              "end": 3.8892
+            },
+            {
+              "text": "it",
+              "start": 3.9092,
+              "end": 4.2429
+            },
+            {
+              "text": "repeats",
+              "start": 4.2629,
+              "end": 4.5966
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "compare",
+      "start": 16.2726,
+      "end": 20.349,
+      "duration": 4.0764,
+      "voStart": 16.5326,
+      "voOffset": 0.26,
+      "audioDuration": 3.5564,
+      "cues": [
+        {
+          "text": "A chatbot gives you an answer.",
+          "start": 0.26,
+          "end": 1.9871,
+          "lines": [
+            "A chatbot gives you an answer."
+          ],
+          "words": [
+            {
+              "text": "A",
+              "start": 0.26,
+              "end": 0.5279
+            },
+            {
+              "text": "chatbot",
+              "start": 0.5479,
+              "end": 0.8157
+            },
+            {
+              "text": "gives",
+              "start": 0.8357,
+              "end": 1.1036
+            },
+            {
+              "text": "you",
+              "start": 1.1236,
+              "end": 1.3914
+            },
+            {
+              "text": "an",
+              "start": 1.4114,
+              "end": 1.6793
+            },
+            {
+              "text": "answer",
+              "start": 1.6993,
+              "end": 1.9671
+            }
+          ]
+        },
+        {
+          "text": "An agent does the work for you.",
+          "start": 2.1271,
+          "end": 3.8164,
+          "lines": [
+            "An agent does the work for you."
+          ],
+          "words": [
+            {
+              "text": "An",
+              "start": 2.1271,
+              "end": 2.3484
+            },
+            {
+              "text": "agent",
+              "start": 2.3684,
+              "end": 2.5898
+            },
+            {
+              "text": "does",
+              "start": 2.6098,
+              "end": 2.8311
+            },
+            {
+              "text": "the",
+              "start": 2.8511,
+              "end": 3.0724
+            },
+            {
+              "text": "work",
+              "start": 3.0924,
+              "end": 3.3137
+            },
+            {
+              "text": "for",
+              "start": 3.3337,
+              "end": 3.555
+            },
+            {
+              "text": "you",
+              "start": 3.575,
+              "end": 3.7964
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "workflow",
+      "start": 20.349,
+      "end": 26.1975,
+      "duration": 5.8485,
+      "voStart": 20.609,
+      "voOffset": 0.26,
+      "audioDuration": 5.3285,
+      "cues": [
+        {
+          "text": "Give it a goal,",
+          "start": 0.26,
+          "end": 1.078,
+          "lines": [
+            "Give it a goal,"
+          ],
+          "words": [
+            {
+              "text": "Give",
+              "start": 0.26,
+              "end": 0.4445
+            },
+            {
+              "text": "it",
+              "start": 0.4645,
+              "end": 0.649
+            },
+            {
+              "text": "a",
+              "start": 0.669,
+              "end": 0.8535
+            },
+            {
+              "text": "goal",
+              "start": 0.8735,
+              "end": 1.058
+            }
+          ]
+        },
+        {
+          "text": "it makes a plan,",
+          "start": 1.218,
+          "end": 2.2243,
+          "lines": [
+            "it makes a plan,"
+          ],
+          "words": [
+            {
+              "text": "it",
+              "start": 1.218,
+              "end": 1.4496
+            },
+            {
+              "text": "makes",
+              "start": 1.4696,
+              "end": 1.7012
+            },
+            {
+              "text": "a",
+              "start": 1.7212,
+              "end": 1.9528
+            },
+            {
+              "text": "plan",
+              "start": 1.9728,
+              "end": 2.2043
+            }
+          ]
+        },
+        {
+          "text": "opens the browser,",
+          "start": 2.3643,
+          "end": 3.4873,
+          "lines": [
+            "opens the browser,"
+          ],
+          "words": [
+            {
+              "text": "opens",
+              "start": 2.3643,
+              "end": 2.7187
+            },
+            {
+              "text": "the",
+              "start": 2.7387,
+              "end": 3.093
+            },
+            {
+              "text": "browser",
+              "start": 3.113,
+              "end": 3.4673
+            }
+          ]
+        },
+        {
+          "text": "searches,",
+          "start": 3.6273,
+          "end": 4.474,
+          "lines": [
+            "searches,"
+          ],
+          "words": [
+            {
+              "text": "searches",
+              "start": 3.6273,
+              "end": 4.454
+            }
+          ]
+        },
+        {
+          "text": "and compares.",
+          "start": 4.614,
+          "end": 5.5885,
+          "lines": [
+            "and compares."
+          ],
+          "words": [
+            {
+              "text": "and",
+              "start": 4.614,
+              "end": 5.0813
+            },
+            {
+              "text": "compares",
+              "start": 5.1013,
+              "end": 5.5685
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "practice",
+      "start": 26.1975,
+      "end": 34.8654,
+      "duration": 8.6679,
+      "voStart": 26.4575,
+      "voOffset": 0.26,
+      "audioDuration": 8.1479,
+      "cues": [
+        {
+          "text": "For example, ask it to book the cheapest flight...",
+          "start": 0.26,
+          "end": 3.1148,
+          "lines": [
+            "For example, ask it to",
+            "book the cheapest flight..."
+          ],
+          "words": [
+            {
+              "text": "For",
+              "start": 0.26,
+              "end": 0.5572
+            },
+            {
+              "text": "example",
+              "start": 0.5772,
+              "end": 0.8744
+            },
+            {
+              "text": "ask",
+              "start": 0.8944,
+              "end": 1.1916
+            },
+            {
+              "text": "it",
+              "start": 1.2116,
+              "end": 1.5088
+            },
+            {
+              "text": "to",
+              "start": 1.5288,
+              "end": 1.826
+            },
+            {
+              "text": "book",
+              "start": 1.846,
+              "end": 2.1432
+            },
+            {
+              "text": "the",
+              "start": 2.1632,
+              "end": 2.4604
+            },
+            {
+              "text": "cheapest",
+              "start": 2.4804,
+              "end": 2.7776
+            },
+            {
+              "text": "flight",
+              "start": 2.7976,
+              "end": 3.0948
+            }
+          ]
+        },
+        {
+          "text": "It checks the flights,",
+          "start": 3.2548,
+          "end": 4.571,
+          "lines": [
+            "It checks the flights,"
+          ],
+          "words": [
+            {
+              "text": "It",
+              "start": 3.2548,
+              "end": 3.5639
+            },
+            {
+              "text": "checks",
+              "start": 3.5839,
+              "end": 3.8929
+            },
+            {
+              "text": "the",
+              "start": 3.9129,
+              "end": 4.2219
+            },
+            {
+              "text": "flights",
+              "start": 4.2419,
+              "end": 4.551
+            }
+          ]
+        },
+        {
+          "text": "compares prices,",
+          "start": 4.711,
+          "end": 5.9783,
+          "lines": [
+            "compares prices,"
+          ],
+          "words": [
+            {
+              "text": "compares",
+              "start": 4.711,
+              "end": 5.3247
+            },
+            {
+              "text": "prices",
+              "start": 5.3447,
+              "end": 5.9583
+            }
+          ]
+        },
+        {
+          "text": "asks for your approval,",
+          "start": 6.1183,
+          "end": 7.446,
+          "lines": [
+            "asks for your approval,"
+          ],
+          "words": [
+            {
+              "text": "asks",
+              "start": 6.1183,
+              "end": 6.4303
+            },
+            {
+              "text": "for",
+              "start": 6.4502,
+              "end": 6.7622
+            },
+            {
+              "text": "your",
+              "start": 6.7822,
+              "end": 7.0941
+            },
+            {
+              "text": "approval",
+              "start": 7.1141,
+              "end": 7.426
+            }
+          ]
+        },
+        {
+          "text": "and books.",
+          "start": 7.586,
+          "end": 8.4079,
+          "lines": [
+            "and books."
+          ],
+          "words": [
+            {
+              "text": "and",
+              "start": 7.586,
+              "end": 7.9769
+            },
+            {
+              "text": "books",
+              "start": 7.9969,
+              "end": 8.3879
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tools",
+      "start": 34.8654,
+      "end": 40.5938,
+      "duration": 5.7284,
+      "voStart": 35.1254,
+      "voOffset": 0.26,
+      "audioDuration": 5.2084,
+      "cues": [
+        {
+          "text": "It gets a browser,",
+          "start": 0.26,
+          "end": 1.3349,
+          "lines": [
+            "It gets a browser,"
+          ],
+          "words": [
+            {
+              "text": "It",
+              "start": 0.26,
+              "end": 0.5087
+            },
+            {
+              "text": "gets",
+              "start": 0.5287,
+              "end": 0.7774
+            },
+            {
+              "text": "a",
+              "start": 0.7974,
+              "end": 1.0461
+            },
+            {
+              "text": "browser",
+              "start": 1.0661,
+              "end": 1.3149
+            }
+          ]
+        },
+        {
+          "text": "code,",
+          "start": 1.4749,
+          "end": 2.0276,
+          "lines": [
+            "code,"
+          ],
+          "words": [
+            {
+              "text": "code",
+              "start": 1.4749,
+              "end": 2.0076
+            }
+          ]
+        },
+        {
+          "text": "files,",
+          "start": 2.1676,
+          "end": 2.9408,
+          "lines": [
+            "files,"
+          ],
+          "words": [
+            {
+              "text": "files",
+              "start": 2.1676,
+              "end": 2.9208
+            }
+          ]
+        },
+        {
+          "text": "an inbox —",
+          "start": 3.0808,
+          "end": 4.0679,
+          "lines": [
+            "an inbox —"
+          ],
+          "words": [
+            {
+              "text": "an",
+              "start": 3.0808,
+              "end": 3.3898
+            },
+            {
+              "text": "inbox",
+              "start": 3.4098,
+              "end": 3.7189
+            },
+            {
+              "text": "—",
+              "start": 3.7389,
+              "end": 4.0479
+            }
+          ]
+        },
+        {
+          "text": "tools for everything.",
+          "start": 4.2079,
+          "end": 5.4684,
+          "lines": [
+            "tools for everything."
+          ],
+          "words": [
+            {
+              "text": "tools",
+              "start": 4.2079,
+              "end": 4.6081
+            },
+            {
+              "text": "for",
+              "start": 4.6281,
+              "end": 5.0282
+            },
+            {
+              "text": "everything",
+              "start": 5.0482,
+              "end": 5.4484
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "guardrails",
+      "start": 40.5938,
+      "end": 46.8807,
+      "duration": 6.2869,
+      "voStart": 40.8538,
+      "voOffset": 0.26,
+      "audioDuration": 5.7669,
+      "cues": [
+        {
+          "text": "But this is not magic.",
+          "start": 0.26,
+          "end": 1.6592,
+          "lines": [
+            "But this is not magic."
+          ],
+          "words": [
+            {
+              "text": "But",
+              "start": 0.26,
+              "end": 0.5198
+            },
+            {
+              "text": "this",
+              "start": 0.5398,
+              "end": 0.7997
+            },
+            {
+              "text": "is",
+              "start": 0.8197,
+              "end": 1.0795
+            },
+            {
+              "text": "not",
+              "start": 1.0995,
+              "end": 1.3594
+            },
+            {
+              "text": "magic",
+              "start": 1.3794,
+              "end": 1.6392
+            }
+          ]
+        },
+        {
+          "text": "It stops when it should.",
+          "start": 1.7992,
+          "end": 3.2247,
+          "lines": [
+            "It stops when it should."
+          ],
+          "words": [
+            {
+              "text": "It",
+              "start": 1.7992,
+              "end": 2.0643
+            },
+            {
+              "text": "stops",
+              "start": 2.0843,
+              "end": 2.3494
+            },
+            {
+              "text": "when",
+              "start": 2.3694,
+              "end": 2.6345
+            },
+            {
+              "text": "it",
+              "start": 2.6545,
+              "end": 2.9196
+            },
+            {
+              "text": "should",
+              "start": 2.9396,
+              "end": 3.2047
+            }
+          ]
+        },
+        {
+          "text": "It asks first.",
+          "start": 3.3647,
+          "end": 4.5324,
+          "lines": [
+            "It asks first."
+          ],
+          "words": [
+            {
+              "text": "It",
+              "start": 3.3647,
+              "end": 3.7339
+            },
+            {
+              "text": "asks",
+              "start": 3.7539,
+              "end": 4.1231
+            },
+            {
+              "text": "first",
+              "start": 4.1431,
+              "end": 4.5124
+            }
+          ]
+        },
+        {
+          "text": "Those are guardrails.",
+          "start": 4.6724,
+          "end": 6.0269,
+          "lines": [
+            "Those are guardrails."
+          ],
+          "words": [
+            {
+              "text": "Those",
+              "start": 4.6724,
+              "end": 5.1039
+            },
+            {
+              "text": "are",
+              "start": 5.1239,
+              "end": 5.5554
+            },
+            {
+              "text": "guardrails",
+              "start": 5.5754,
+              "end": 6.0069
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "summary",
+      "start": 46.8807,
+      "end": 52.4649,
+      "duration": 5.5842,
+      "voStart": 47.1407,
+      "voOffset": 0.26,
+      "audioDuration": 5.0642,
+      "cues": [
+        {
+          "text": "Memory...",
+          "start": 0.26,
+          "end": 0.8964,
+          "lines": [
+            "Memory..."
+          ],
+          "words": [
+            {
+              "text": "Memory",
+              "start": 0.26,
+              "end": 0.8764
+            }
+          ]
+        },
+        {
+          "text": "tools...",
+          "start": 1.0364,
+          "end": 1.7914,
+          "lines": [
+            "tools..."
+          ],
+          "words": [
+            {
+              "text": "tools",
+              "start": 1.0364,
+              "end": 1.7714
+            }
+          ]
+        },
+        {
+          "text": "guardrails.",
+          "start": 1.9314,
+          "end": 2.8295,
+          "lines": [
+            "guardrails."
+          ],
+          "words": [
+            {
+              "text": "guardrails",
+              "start": 1.9314,
+              "end": 2.8095
+            }
+          ]
+        },
+        {
+          "text": "Together, those make an AI agent.",
+          "start": 2.9695,
+          "end": 5.3242,
+          "lines": [
+            "Together, those make an AI agent."
+          ],
+          "words": [
+            {
+              "text": "Together",
+              "start": 2.9695,
+              "end": 3.342
+            },
+            {
+              "text": "those",
+              "start": 3.362,
+              "end": 3.7344
+            },
+            {
+              "text": "make",
+              "start": 3.7544,
+              "end": 4.1269
+            },
+            {
+              "text": "an",
+              "start": 4.1469,
+              "end": 4.5193
+            },
+            {
+              "text": "AI",
+              "start": 4.5393,
+              "end": 4.9118
+            },
+            {
+              "text": "agent",
+              "start": 4.9318,
+              "end": 5.3042
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "outro",
+      "start": 52.4649,
+      "end": 56.8028,
+      "duration": 4.3379,
+      "voStart": 52.7249,
+      "voOffset": 0.26,
+      "audioDuration": 2.4779,
+      "cues": [
+        {
+          "text": "Less chat.",
+          "start": 0.26,
+          "end": 1.0331,
+          "lines": [
+            "Less chat."
+          ],
+          "words": [
+            {
+              "text": "Less",
+              "start": 0.26,
+              "end": 0.6265
+            },
+            {
+              "text": "chat",
+              "start": 0.6465,
+              "end": 1.0131
+            }
+          ]
+        },
+        {
+          "text": "More done.",
+          "start": 1.1731,
+          "end": 1.8949,
+          "lines": [
+            "More done."
+          ],
+          "words": [
+            {
+              "text": "More",
+              "start": 1.1731,
+              "end": 1.514
+            },
+            {
+              "text": "done",
+              "start": 1.534,
+              "end": 1.8749
+            }
+          ]
+        },
+        {
+          "text": "It's a loop.",
+          "start": 2.0349,
+          "end": 2.7379,
+          "lines": [
+            "It's a loop."
+          ],
+          "words": [
+            {
+              "text": "It's",
+              "start": 2.0349,
+              "end": 2.2492
+            },
+            {
+              "text": "a",
+              "start": 2.2692,
+              "end": 2.4835
+            },
+            {
+              "text": "loop",
+              "start": 2.5035,
+              "end": 2.7179
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
